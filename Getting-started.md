@@ -1,13 +1,17 @@
 # Getting started
 ## What is Arcady AutoMapper?
-This is an JavaScript port of the original AutoMapper implementation for .NET (<https://github.com/AutoMapper/AutoMapper>). The pursuit of this implementation is to reach as comparable as possible usage and functionality to the original AutoMapper implementation. For type safety (both for writing and maintaining the AutoMapper source code) we have been implementing this port with TypeScript. All JavaScript files in the repository therefore are TypeScript generated files, only here for Bower's (<http://bower.io/search/?q=arcady-automapper>) sake.
+This is an JavaScript port of the original AutoMapper implementation for .NET (<https://github.com/AutoMapper/AutoMapper>). In line with the original implementation, Arcady AutoMapper uses a fluent configuration API to define an object-object mapping strategy. The ideas for the fluent configuration syntax are based on the [jsAutoMapper implementation](http://johnkalberer.com/2011/08/24/automapper-in-javascript/). 
+
+The pursuit of this implementation is to reach as comparable as possible usage and functionality to the original AutoMapper implementation. For type safety (both for writing and maintaining the AutoMapper source code), Arcady has been implementing this port in TypeScript. All JavaScript files in the repository therefore are TypeScript generated files, mainly here for our Bower package's sake (http://bower.io/search/?q=arcady-automapper)
 
 Currently, not all functionality is ported to JavaScript, but more is to come. Feel free to suggest additional features and/or priority.
 
 ## Why use Arcady AutoMapper?
-Well, an excellent explanation on using AutoMapper can be found on the original project's wiki: <https://github.com/AutoMapper/AutoMapper/wiki/Getting-started>. The Arcady AutoMapper port brings as much as possible of the fine stuff to JavaScript - that's why ;) .
+Well, an excellent explanation on using AutoMapper can be found on the original project's wiki: <https://github.com/AutoMapper/AutoMapper/wiki/Getting-started>. The Arcady AutoMapper port brings as much as possible of the fine stuff to JavaScript - that's probably why you would want to use this library ;) .
 
 ## How do I use Arcady AutoMapper?
+You can clone the GitHub library or use the [`arcady-automapper` Bower package](http://bower.io/search/?q=arcady-automapper) to start using this library.
+
 The AutoMapper implementation is created as a Singleton. AutoMapper registers itself on the global scope with the `automapper` variable. Basically, the `automapper` instance offers two public functions:
 
 `automapper.createMap(sourceKey: string, destinationKey: string)`

@@ -9,7 +9,7 @@ Arcady AutoMapper supports the following platforms:
 * TypeScript
 * JavaScript
 
-Are you new to AutoMapper? Extensive documentation is planned for the nearby future, for now please check out the [Getting started page](https://github.com/ArcadyIT/AutoMapper/wiki/Getting-started).
+Are you new to AutoMapper? Extensive documentation is planned for the nearby future, for now please check out the [[Getting started]] page.
 
 Happy coding,
 

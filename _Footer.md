@@ -1,0 +1,1 @@
+Arcady AutoMapper is Copyright © 2015 Arcady BV and other contributors under the MIT license.

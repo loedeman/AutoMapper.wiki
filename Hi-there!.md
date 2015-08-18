@@ -1,4 +1,3 @@
-# Hi there!
 Welcome to the Arcady AutoMapper wiki! Arcady is a convention-based object-object mapper in JavaScript, based on the [AutoMapper .NET library](https://github.com/AutoMapper/AutoMapper). 
 
 In line with the original implementation, Arcady AutoMapper uses a fluent configuration API to define an object-object mapping strategy. The pursuit of this implementation is to reach as comparable as possible usage and functionality to the original AutoMapper implementation. For type safety (both for writing and maintaining the AutoMapper source code), Arcady has been implementing this port in TypeScript. All JavaScript files in the repository therefore are TypeScript generated files, mainly here for our Bower package's sake (http://bower.io/search/?q=arcady-automapper).

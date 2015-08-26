@@ -31,3 +31,31 @@ automapper
     .convertToType(BeerBuyingYoungster)
     .withProfile('ValidatedAgeMappingProfile');
 ```
+
+## What's under the hood when chaining functions?
+When chaining multiple functions together, it is of utmost importance the end result of chaining functions together stays a stable, understandable result. For instance, if we stack multiple forMember functions together for the same destination property, we are obviously expecting a multi-step missile (why else would we chose to go there otherwise?). Let's make clear what we intend, using a sample (one of the  actual unit test bodies):
+
+```typescript
+// arrange
+var birthdayString = '2000-01-01T00:00:00.000Z';
+var objA = { birthdayString: birthdayString };
+
+var fromKey = 'FromBirthdayString';
+var toKey = 'ToBirthdayDateObject';
+
+automapper
+    .createMap(fromKey, toKey)
+    .forMember('birthday', (opts: AutoMapperJs.IMemberConfigurationOptions) => { opts.mapFrom('birthdayString'); })
+    .forMember('birthday', (opts: AutoMapperJs.IMemberConfigurationOptions) => { return new Date(opts.destinationPropertyValue); });
+
+// act
+var objB = automapper.map(fromKey, toKey, objA);
+
+// assert
+expect(objB.birthday instanceof Date).toBeTruthy();
+expect(objB.birthday.toISOString()).toEqual('2000-01-01T00:00:00.000Z');
+```
+
+In this sample, the first step is to get the initial mapping value from the source object property `birtdayString`. Since it is a string, we do not want to set the resulting value directly into the destination object. Therefore, we chain another forMember call to return the Date object for this string value.
+
+In case you are wondering about the execution order of chains: chained methods are executed in a top-down manner. However, there are some specialties which are treated differently when discovered at configuration time. Amongst those specialties are [[opts.ignore()|create-map-for-member:-ignore] and [[opts.mapFrom()|create-map-for-member:-map-from]], which are called before any other 'normal' function call.

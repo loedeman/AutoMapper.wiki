@@ -25,10 +25,13 @@ automapper
 The initialize function initializes the mapper with the supplied configuration. The function takes a single configuration function as parameter. This configuration function is called by the library, providing an IConfiguration object. This object discloses the following main functionality (find out more about each function by following its link):
 ```typescript
 addProfile(profile: IProfile): void;
+createMap(sourceKey: string, destinationKey: string): IAutoMapperCreateMapChainingFunctions;
 ```
 
 ### createMap
-The createMap function registers a mapping profile. AutoMapper by default maps all properties which are equally named and typed in the source and destination object types. Since JavaScript typing is very limited, this implementation by default creates a destination object with identical property names and values as the source object. However, this behaviour can be changed using custom mapping configuration. The return type of the createMap function is the IAutoMapperCreateMapChainingFunctions interface, offering the following public functions (find out more about each function by following its link):
+The createMap function registers a mapping profile. AutoMapper by default maps all properties which are equally named and typed in the source and destination object types. Since JavaScript typing is very limited, this implementation by default creates a destination object with identical property names and values as the source object. However, this behaviour can be changed using custom mapping configuration.
+
+The return type of the createMap function is the IAutoMapperCreateMapChainingFunctions interface, offering the following public functions (find out more about each function by following its link):
 ```typescript
 forMember: (sourceProperty: string, valueOrFunction: any);
 forSourceMember: (sourceProperty: string, sourceMemberConfigurationFunction: (opts: ISourceMemberConfigurationOptions) => void);

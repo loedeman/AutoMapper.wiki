@@ -4,7 +4,13 @@
 ### Configuration  
 [[Initialization (initialize)|initialize]]  
 [[Mapping configuration (createMap)|create-map]]  
-* [[forMember|create-map-for-member]]
+* [[forMember|create-map-for-member]]  
+** [[mapFrom|create-map-for-member:-map-from]]
+** [[ignore|create-map-for-member:-ignore]]
+* [[forSourceMember|create-map-for-source-member]]  
+* [[forAllMembers|create-map-for-all-members]]  
+* [[convertUsing|create-map-convert-using]]  
+* [[convertToType|create-map-convert-to-type]]  
 [[Mapping (map)|map]]  
 
 ### Advanced  

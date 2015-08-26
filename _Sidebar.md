@@ -2,9 +2,10 @@
 [[Getting started]]  
 
 ### Configuration  
-[[Initialization|initialize]]  
-[[Mapping configuration|create-map]]  
-[[Mapping|map]]  
+[[Initialization (initialize)|initialize]]  
+[[Mapping configuration (createMap)|create-map]]  
+* [[forMember|create-map-for-member]]
+[[Mapping (map)|map]]  
 
 ### Advanced  
 [[Currying|advanced:-currying]]  

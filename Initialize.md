@@ -7,7 +7,7 @@ createMap(sourceKey: string, destinationKey: string): IAutoMapperCreateMapChaini
 ```
 
 ## [[addProfile|advanced:-profiles]]
-In advanced cases, you could have a need to differentiate mapping configuration even further than just creating mappings. One of those cases is a differentiation in naming conventions between source and destination objects (e.g. PascalCase to camelCase property names). In those cases you mapping profiles are to the rescue. In order to make a mapping profile available for mapping, you have to instantiate the mapping profile and add it using the [[addProfile|advanced-profiles]] function. [[Profiles|advanced:-profiles]] are an advanced topic with an entire page of their own: check out the [[profiles page|advanced:-profiles]] if you want to dive in much deeper.
+In advanced cases, you could have a need to differentiate mapping configuration even further than just creating mappings. One of those cases is a differentiation in naming conventions between source and destination objects (e.g. PascalCase to camelCase property names). In those cases you mapping profiles are to the rescue. In order to make a mapping profile available for mapping, you have to instantiate the mapping profile and add it using the [[addProfile|advanced:-profiles]] function. [[Profiles|advanced:-profiles]] are an advanced topic with an entire page of their own: check out the [[profiles page|advanced:-profiles]] if you want to dive in much deeper.
 
 ```typescript
 class CamelCaseToPascalCaseMappingProfile extends AutoMapperJs.Profile {

@@ -11,14 +11,6 @@ Arcady AutoMapper supports the following platforms:
 
 Are you new to AutoMapper? Extensive documentation is planned for the nearby future, for now please check out the [[Getting started]] page.
 
-## General Features
-* [[Configuration]]
-* [[Flattening]]
-* [[Projection]]
-* [[Lists and Arrays]]
-* [[Custom Type Converters]]
-* [[Custom Value Resolvers]]
-
 ## Samples
 The source code contains unit tests (samples are yet to come) for all of the features listed above. To view the unit tests, browse the [source code](https://github.com/ArcadyIT/AutoMapper/tree/master/test/tests).
 

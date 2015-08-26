@@ -1,5 +1,5 @@
 # Ignore destination properties
-It is possible to ignore destination properties while mapping.
+It is possible to ignore destination properties while mapping using the [[createMap|create-map]].[[forMember|for-member]].ignore function.
 
 ```typescript
 // arrange

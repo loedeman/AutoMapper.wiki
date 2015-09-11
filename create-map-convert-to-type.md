@@ -21,3 +21,31 @@ automapper.map((src: string, dst: string, srcObj: any) => {
   // ...
 });
 ```
+## Usage sample
+The class definition:
+```typescript
+class DemoToBusinessType {
+}
+```
+
+Using the defined class:
+```typescript
+//arrange
+var objA = { ApiProperty: 'From A' };
+
+
+var fromKey = '{7AC4134B-ECC1-464B-B144-5C9D8F5B5A7E}';
+var toKey = '{2BDE907C-1CE6-4CC5-A601-9A94CA6C4737}';
+
+automapper
+	.createMap(fromKey, toKey)
+	.forMember('property', (opts: AutoMapperJs.IMemberConfigurationOptions) => { opts.mapFrom('ApiProperty'); })
+	.convertToType(DemoToBusinessType);
+
+// act
+var objB = automapper.map(fromKey, toKey, objA);
+
+// assert
+expect(objB instanceof DemoToBusinessType).toBeTruthy();
+expect(objB.property).toEqual(objA.ApiProperty);
+```

@@ -1,5 +1,5 @@
 # convertUsing
-Standard mapping is very useful in many situations. However, there are some scenarios in which mapping will not provide the expected result.
+Standard mapping is very useful in many situations. However, there are some scenarios in which mapping will not provide the expected result. That is where [[custom type converters|advanced:-type-converters]] come to play.
 
 The [[createMap|create-map]].convertUsing function specifies a custom type converter to be used when mapping a source to a destination. Using this function means skipping normal member mapping and converting using a custom type converter. This type converter will be instantiated (when using a class) or executed (when using a function) during mapping.
 

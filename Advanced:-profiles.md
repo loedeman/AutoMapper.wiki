@@ -4,8 +4,8 @@ By default, mappings are global. Also, there is only one mapping for each source
 ## Using Profiles
 Using a profile is pretty straightforward. Profiles can be specified on [[initialization|initialize]] or when [[creating a mapping configuration|create-map]] for a certain source and destination.
 
-### Specifying a profile on [[initialize|initialize]]
-Global profile configuration can be taken care of during initalization using the configuration function's `addProfile` function:
+### Adding profiles on [[initialize|initialize]]
+Profiles have to be configured during initalization using the configuration function's `addProfile` function:
 
 ```typescript
 class CamelCaseToPascalCaseMappingProfile extends AutoMapperJs.Profile {
@@ -25,4 +25,17 @@ automapper.initialize((config: AutoMapperJs.IConfiguration) => {
 });
 ```
 
-### Specifying a profile on [[mapping configuration|create-map]]
+### Specifying a profile to be used on [[mapping configuration|create-map]]
+Specifying a mapping profile at initialization results in a profile being available, however, it will not be used yet. In order to use the defined profile, you should specify your profile on [[mapping configuration|create-map]]:
+
+```typescript
+const sourceObject = { fullName: 'John Doe' };
+
+automapper
+    .createMap(sourceKey, destinationKey)
+    .withProfile('CamelCaseToPascalCase');
+
+var result = automapper.map(sourceKey, destinationKey, sourceObject);
+
+expect(result).toEqualData({ FullName: 'John Doe' });
+```

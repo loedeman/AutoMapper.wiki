@@ -2,7 +2,7 @@
 [[Getting started]]  
 [[Mapping performance]]
 
-### Configuration  
+### [[Configuration]]  
 [[Initialization (initialize)|initialize]]  
 [[Mapping configuration (createMap)|create-map]]  
 * [[forMember|create-map-for-member]]  

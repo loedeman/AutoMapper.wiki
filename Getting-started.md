@@ -50,6 +50,13 @@ var objB = automapper.map('sourceType', 'destinationType', objA);
 }
 ```
 
+## Samples
+The source code contains nearly 100% unit tests for every implemented feature. To view the unit tests, browse the [source code](https://github.com/ArcadyIT/AutoMapper/tree/master/test/tests).
+
+You can also run the configuration samples:
+* locally, after cloning this repository;
+* directly from GitHub, using the [configuration samples page url](https://rawgit.com/ArcadyIT/AutoMapper/master/samples/index.html).
+
 Happy coding!
 
 The Arcady devs

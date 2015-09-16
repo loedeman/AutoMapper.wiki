@@ -1,5 +1,6 @@
 ### [[Home]]  
 [[Getting started]]  
+[[Mapping performance]]
 
 ### Configuration  
 [[Initialization (initialize)|initialize]]  

@@ -12,7 +12,11 @@ Arcady AutoMapper supports the following platforms:
 Are you new to AutoMapper? Please check out the [[Getting started]] page or the rest of this Wiki.
 
 ## Samples
-The source code contains unit tests (samples are yet to come) for all of the features listed above. To view the unit tests, browse the [source code](https://github.com/ArcadyIT/AutoMapper/tree/master/test/tests).
+The source code contains nearly 100% unit tests for all of the features listed above. To view the unit tests, browse the [source code](https://github.com/ArcadyIT/AutoMapper/tree/master/test/tests).
+
+You can also run the configuration samples:
+* locally, after cloning this repository;
+* directly from GitHub, using the [configuration samples page url](https://rawgit.com/ArcadyIT/AutoMapper/master/samples/index.html).
 
 ## Housekeeping
 Arcady AutoMapper is registered as a Bower package, named [`arcady-automapper`](http://bower.io/search/?q=arcady-automapper). Arcady AutoMapper is also registered as an NPM package, named [`arcady-automapper`](https://www.npmjs.com/package/arcady-automapper).

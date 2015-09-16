@@ -15,7 +15,7 @@ You can clone the GitHub library or use the [`arcady-automapper` Bower package](
 The AutoMapper implementation is created as a Singleton. AutoMapper registers itself on the global scope with the `automapper` variable. The `automapper` instance offers three public functions:
 
 ```typescript
-automapper.initialize(configFunction: (config: IConfiguration) => void): void;`
+automapper.initialize(configFunction: (config: IConfiguration) => void): void;
 automapper.createMap(sourceKey: string, destinationKey: string);
 automapper.map(sourceKey: string, destinationKey: string, sourceObject: any);
 ```

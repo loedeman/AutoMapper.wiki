@@ -1,5 +1,5 @@
 # Ignore source properties
-It is possible to ignore source properties while mapping using the [[createMap|create-map]].[[forSourceMember|for-source-member]].ignore function.
+It is possible to ignore source properties while mapping using the [[createMap|create-map]].[[forSourceMember|create-map-for-source-member]].ignore function.
 
 ```typescript
         // arrange

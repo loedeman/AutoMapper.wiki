@@ -7,6 +7,7 @@ The return type of the createMap function is the [[IAutoMapperCreateMapChainingF
 forMember: (sourceProperty: string, valueOrFunction: any);
 forSourceMember: (sourceProperty: string, sourceMemberConfigurationFunction: (opts: ISourceMemberConfigurationOptions) => void);
 forAllMembers: (func: (destinationObject: any, destinationPropertyName: string, value: any) => void);
+ignoreAllNonExisting: ();
 convertUsing: (typeConverterClassOrFunction: any);
 convertToType: (typeClass: new () => any);
 ```
@@ -15,5 +16,6 @@ Find out more about each function by following its link:
 * [[forMember|create-map-for-member]]
 * [[forSourceMember|create-map-for-source-member]]
 * [[forAllMembers|create-map-for-all-members]]
+* [[ignoreAllNonExisting|create-map-ignore-all-non-existing]]
 * [[convertUsing|create-map-convert-using]]
 * [[convertToType|create-map-convert-to-type]]

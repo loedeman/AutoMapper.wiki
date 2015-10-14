@@ -17,6 +17,7 @@
 * [[convertUsing|create-map-convert-using]]  
 * [[withProfile|advanced:-profiles]]  
 
+[[Validation (assertConfigurationIsValid)|assert-configuration-is-valid]]  
 [[Mapping (map)|map]]  
 
 ### Advanced  

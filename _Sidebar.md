@@ -26,3 +26,4 @@
 [[Profiles|advanced:-profiles]]  
 [[Chaining|advanced:-chaining]]  
 [[Naming conventions|advanced:-naming-conventions]]  
+[[Asynchronous mapping|advanced:-Asynchronous-mapping]]  

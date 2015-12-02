@@ -1,1 +1,1 @@
-Arcady AutoMapper is Copyright © 2015 Arcady BV and other contributors under the MIT license.
+AutoMapperTS is Copyright © 2015 Bert Loedeman and other contributors under the MIT license.

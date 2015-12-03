@@ -19,6 +19,6 @@ You can also run the configuration samples:
 * directly from GitHub, using the [configuration samples page url](https://rawgit.com/loedeman/AutoMapper/master/samples/index.html).
 
 ## Housekeeping
-AutoMapperTS is registered as a Bower package, named [`arcady-automapper`](http://bower.io/search/?q=arcady-automapper). AutoMapperTS is also registered as an NPM package, named [`arcady-automapper`](https://www.npmjs.com/package/arcady-automapper).
+AutoMapperTS is registered as a Bower package, named [`automapper-ts`](http://bower.io/search/?q=automapper-ts). AutoMapperTS is also registered as an NPM package, named [`automapper-ts`](https://www.npmjs.com/package/automapper-ts).
 
 Happy coding!

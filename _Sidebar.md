@@ -27,3 +27,4 @@
 [[Chaining|advanced:-chaining]]  
 [[Naming conventions|advanced:-naming-conventions]]  
 [[Asynchronous mapping|advanced:-Asynchronous-mapping]]  
+[[Flattening and nesting|advanced:-Flattening-and-nesting]]  

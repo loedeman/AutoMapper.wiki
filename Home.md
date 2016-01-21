@@ -21,4 +21,6 @@ You can also run the configuration samples:
 ## Housekeeping
 AutoMapperTS is registered as a Bower package, named [`automapper-ts`](http://bower.io/search/?q=automapper-ts). AutoMapperTS is also registered as an NPM package, named [`automapper-ts`](https://www.npmjs.com/package/automapper-ts).
 
+![automapper-ts @ npmjs.com](https://nodei.co/npm/automapper-ts.png?downloads=true&downloadRank=true&stars=true)
+
 Happy coding!

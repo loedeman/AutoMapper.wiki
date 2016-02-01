@@ -2,7 +2,7 @@
 ## What is AutoMapperTS?
 This is an JavaScript functionality port of the original [AutoMapper implementation for .NET](https://github.com/AutoMapper/AutoMapper). In line with the original implementation, AutoMapperTS uses a fluent configuration API to define an object-object mapping strategy. The basic idea of the fluent configuration syntax implementation are based on the [jsAutoMapper implementation](http://johnkalberer.com/2011/08/24/automapper-in-javascript/). 
 
-The pursuit of this implementation is to reach a look-and-feel which is as comparable as possible to the original AutoMapper implementation. For type safety (both for writing and maintaining the AutoMapper source code), this library port has been implemented in TypeScript. All JavaScript files in the repository therefore are TypeScript generated files, mainly here for sake of the [`automapper-ts` Bower package](http://bower.io/search/?q=automapper-ts).
+The pursuit of this implementation is to reach a look-and-feel which is as comparable as possible to the original AutoMapper implementation. For type safety (both for writing and maintaining the AutoMapper source code), this library port has been implemented in TypeScript. All JavaScript files in the repository therefore are TypeScript generated files, mainly here for sake of the [`automapper-ts` NPM package](https://www.npmjs.com/package/automapper-ts) and [`automapper-ts` Bower package](http://bower.io/search/?q=automapper-ts).
 
 A lot of functionality is implemented in JavaScript. Feel free to suggest additional features and/or priority. Should there be an issue with the current implementation, please let us know!
 

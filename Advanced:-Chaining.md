@@ -1,5 +1,5 @@
 # Advanced topic: Chaining
-Chaining, also often referred to as 'Fluent API functionality', is a technique where each function returns (a flavor) itself to enable method chaining using only dots between chained statements. Arcady AutoMapper provides chaining support in a couple of situations.
+Chaining, also often referred to as 'Fluent API functionality', is a technique where each function returns (a flavor) itself to enable method chaining using only dots between chained statements. AutoMapperTS provides chaining support in a couple of situations.
 
 ## Mapping configuration (createMap)
 The return type of the createMap function is the IAutoMapperCreateMapChainingFunctions interface, offering public functions displayed below. Key fact in this scenario is that each function returns the same interface to enable chaining.

@@ -2,15 +2,15 @@
 ## What is AutoMapperTS?
 This is an JavaScript functionality port of the original [AutoMapper implementation for .NET](https://github.com/AutoMapper/AutoMapper). In line with the original implementation, AutoMapperTS uses a fluent configuration API to define an object-object mapping strategy. The basic idea of the fluent configuration syntax implementation are based on the [jsAutoMapper implementation](http://johnkalberer.com/2011/08/24/automapper-in-javascript/). 
 
-The pursuit of this implementation is to reach a look-and-feel which is as comparable as possible to the original AutoMapper implementation. For type safety (both for writing and maintaining the AutoMapper source code), this library port has been implemented in TypeScript. All JavaScript files in the repository therefore are TypeScript generated files, mainly here for sake of the [`arcady-automapper` Bower package](http://bower.io/search/?q=arcady-automapper).
+The pursuit of this implementation is to reach a look-and-feel which is as comparable as possible to the original AutoMapper implementation. For type safety (both for writing and maintaining the AutoMapper source code), this library port has been implemented in TypeScript. All JavaScript files in the repository therefore are TypeScript generated files, mainly here for sake of the [`automapper-ts` Bower package](http://bower.io/search/?q=automapper-ts).
 
 A lot of functionality is implemented in JavaScript. Feel free to suggest additional features and/or priority. Should there be an issue with the current implementation, please let us know!
 
 ## Why use AutoMapper?
-Well, an excellent explanation on using AutoMapper can be found on the [original project's wiki](https://github.com/AutoMapper/AutoMapper/wiki/Getting-started). The Arcady AutoMapper port brings as much as possible of the fine stuff to JavaScript - that's probably why you would want to use this library ;) .
+Well, an excellent explanation on using AutoMapper can be found on the [original project's wiki](https://github.com/AutoMapper/AutoMapper/wiki/Getting-started). The AutoMapperTS port brings as much as possible of the fine stuff to JavaScript - that's probably why you would want to use this library ;) .
 
 ## How do I use AutoMapperTS?
-You can clone the GitHub library or use the [`arcady-automapper` Bower package](http://bower.io/search/?q=arcady-automapper) to start using this library.
+You can clone the GitHub library, use the [`automapper-ts` NPM package](https://www.npmjs.com/package/automapper-ts) or use the [`automapper-ts` Bower package](http://bower.io/search/?q=automapper-ts) to start using this library.
 
 The AutoMapperTS implementation is created as a Singleton. AutoMapperTS registers itself on the global scope with the `automapper` variable. The `automapper` instance offers a few public functions:
 

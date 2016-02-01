@@ -1,7 +1,7 @@
 # Advanced topic: Currying
-Currying, especially currying possibilities in Javascript, is explained in an excellent way by Douglas Crockford: http://www.crockford.com/javascript/www_svendtofte_com/code/curried_javascript/index.html (recommended article!). The sample code Douglas provides at the bottom of his post has been implemented in the Arcady AutoMapper implementation.
+Currying, especially currying possibilities in Javascript, is explained in an excellent way by Douglas Crockford: http://www.crockford.com/javascript/www_svendtofte_com/code/curried_javascript/index.html (recommended article!). The sample code Douglas provides at the bottom of his post has been implemented in the AutoMapperTS implementation.
 
-This wiki will not go into every currying detail, instead it will only highlight the usage possibilities for the Arcady AutoMapper implementation.
+This wiki will not go into every currying detail, instead it will only highlight the usage possibilities for the AutoMapperTS implementation.
 
 ## Brief functional introduction
 Douglas Crockford describes currying as follows:
